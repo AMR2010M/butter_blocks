@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butterfly CSS v2 | Attribute-Based Framework</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/AMR2010M/butterfly-css@main/attrfly.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body body blue-gray-50 font-43>
+    <!-- Header -->
+    <header w-full top fixed z-1000 shadow bg-white>
+        <nav navbar responsive re jc-space-between p-20>
+            <div flex-row ai-center>
+                <span logo font-37 tpurple-900 tbold>Butterfly<span class="tblue-700">CSS</span></span>
+            </div>
+            <ul flex-row ai-center gap-30 mr-30>
+                <li><a href="#features" tpurple-700 hover-1>Features</a></li>
+                <li><a href="#examples" tpurple-700 hover-1>Examples</a></li>
+                <li><a href="#testimonials" tpurple-700 hover-1>Testimonials</a></li>
+                <li><a href="#pricing" tpurple-700 hover-1>Pricing</a></li>
+            </ul>
+            <button btn="purple" hover-1>Get Started</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section responsive re p-50 mt-80 jc-center ai-center>
+        <div flex-column w-50p ai-center text-center>
+            <h1 tlarge tpurple-900 tbold mb-20>Transform Your Web Development</h1>
+            <p tmedium tgray-700 mb-40>Butterfly CSS v2 is the first attribute-based CSS framework that gives you complete control with minimal effort. Build responsive, beautiful websites faster than ever.</p>
+            <div flex-row gap-20>
+                <button btn="purple" hover-1>Download v2.0</button>
+                <button btn="blue" hover-1>View Documentation</button>
+            </div>
+        </div>
+        <div w-40p h-400 flex-column jc-center ai-center>
+            <div w-300 h-300 blue rounded pulse relative>
+                <div circle w-100 h-100 pink absolute top-0 left-0 rotate-45></div>
+                <div circle w-100 h-100 purple absolute bottom-0 right-0 rotate-135></div>
+                <div w-full h-full flex-column jc-center ai-center>
+                    <i class="fas fa-butterfly" tlarge twhite></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Responsive Demo -->
+    <section bp p-50 flex-column ai-center>
+        <h2 tmedium tbold twhite mb-30>Responsive Magic</h2>
+        <p tsmall twhite mb-40 w-70p text-center>See how the [responsive] and [re] attributes work together to create adaptive layouts</p>
+        
+        <div responsive re p-30 bg-white rounded shadow w-80p>
+            <div flex-row jc-center ai-center mb-30>
+                <div w-50 h-50 circle blue flex-column jc-center ai-center>
+                    <i class="fas fa-desktop" tmedium twhite></i>
+                </div>
+                <div w-50 h-50 circle pink flex-column jc-center ai-center>
+                    <i class="fas fa-tablet-alt" tmedium twhite></i>
+                </div>
+                <div w-50 h-50 circle purple flex-column jc-center ai-center>
+                    <i class="fas fa-mobile-alt" tmedium twhite></i>
+                </div>
+            </div>
+            
+            <div responsive re p-20 bg-blue-gray-50 rounded>
+                <div re w-full p-20 flex-column ai-center>
+                    <div w-full h-100 bg-blue-100 rounded p-20 mb-20 flex-column ai-center>
+                        <p tbold tblue-800>[responsive] Container</p>
+                        <p tsmall tblue-700>flex-direction: row (large screens)</p>
+                    </div>
+                    
+                    <div flex-row jc-space-around w-full>
+                        <div re w-45p p-20 bg-purple-100 rounded flex-column ai-center>
+                            <p tbold tpurple-800>[re] Child Element</p>
+                            <p tsmall tpurple-700>flex-direction: column (≤1200px)</p>
+                            <div w-80 h-80 circle purple flex-column jc-center ai-center mt-20>
+                                <i class="fas fa-mobile" tmedium twhite></i>
+                            </div>
+                        </div>
+                        
+                        <div re w-45p p-20 bg-pink-100 rounded flex-column ai-center>
+                            <p tbold tpink-800>[re] Child Element</p>
+                            <p tsmall tpink-700>flex-direction: column (≤1200px)</p>
+                            <div w-80 h-80 circle pink flex-column jc-center ai-center mt-20>
+                                <i class="fas fa-tablet" tmedium twhite></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" p-50 flex-column ai-center>
+        <h2 tmedium tbold tpurple-900 mb-30>Powerful Features</h2>
+        <p tsmall tgray-700 mb-50 w-70p text-center>Butterfly CSS v2 comes packed with everything you need to create stunning, responsive websites</p>
+        
+        <div responsive re gap-30 w-90p>
+            <div re w-30p p-30 bg-white rounded shadow flex-column ai-center hover-1>
+                <div w-80 h-80 circle blue flex-column jc-center ai-center mb-30>
+                    <i class="fas fa-palette" tlarge twhite></i>
+                </div>
+                <h3 tbold tblue-800 mb-20>Attribute-Based Styling</h3>
+                <p tsmall tgray-700 text-center>Style elements directly with HTML attributes - no CSS classes needed</p>
+            </div>
+            
+            <div re w-30p p-30 bg-white rounded shadow flex-column ai-center hover-1>
+                <div w-80 h-80 circle purple flex-column jc-center ai-center mb-30>
+                    <i class="fas fa-mobile-alt" tlarge twhite></i>
+                </div>
+                <h3 tbold tpurple-800 mb-20>True Responsiveness</h3>
+                <p tsmall tgray-700 text-center>[responsive] and [re] attributes work together for perfect mobile adaptation</p>
+            </div>
+            
+            <div re w-30p p-30 bg-white rounded shadow flex-column ai-center hover-1>
+                <div w-80 h-80 circle pink flex-column jc-center ai-center mb-30>
+                    <i class="fas fa-bolt" tlarge twhite></i>
+                </div>
+                <h3 tbold tpink-800 mb-20>Built-in Animations</h3>
+                <p tsmall tgray-700 text-center>Add eye-catching animations with simple attributes like pulse, bounce, and spin</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Examples -->
+    <section id="examples" bp p-50 flex-column ai-center>
+        <h2 tmedium tbold twhite mb-30>Real-World Examples</h2>
+        <p tsmall twhite-90 mb-50 w-70p text-center>See how Butterfly CSS attributes create beautiful components</p>
+        
+        <div responsive re gap-30 w-90p>
+            <div re w-45p>
+                <div card bg-white hover-1>
+                    <h3 tbold tpurple-800 mb-20>Profile Card</h3>
+                    <div flex-row ai-center mb-20>
+                        <div w-80 h-80 circle bg-blue-200 flex-column jc-center ai-center>
+                            <i class="fas fa-user" tmedium tblue-800></i>
+                        </div>
+                        <div ml-20>
+                            <p tbold>Alex Johnson</p>
+                            <p tsmall tgray-700>Web Developer</p>
+                        </div>
+                    </div>
+                    <p tsmall tgray-700 mb-20>Building beautiful interfaces with Butterfly CSS</p>
+                    <button btn="blue" w-full>View Profile</button>
+                </div>
+            </div>
+            
+            <div re w-45p>
+                <div card bg-white hover-1>
+                    <h3 tbold tpurple-800 mb-20>Pricing Plan</h3>
+                    <div flex-row ai-baseline mb-20>
+                        <h1 tlarge tblue-800 tbold>$29</h1>
+                        <p tsmall tgray-700>/month</p>
+                    </div>
+                    <ul mb-30>
+                        <li flex-row ai-center mb-10>
+                            <i class="fas fa-check" tsmall tgreen-600 mr-10></i>
+                            <span>Unlimited projects</span>
+                        </li>
+                        <li flex-row ai-center mb-10>
+                            <i class="fas fa-check" tsmall tgreen-600 mr-10"></i>
+                            <span>Premium support</span>
+                        </li>
+                        <li flex-row ai-center mb-10>
+                            <i class="fas fa-check" tsmall tgreen-600 mr-10"></i>
+                            <span>All components</span>
+                        </li>
+                    </ul>
+                    <button btn="purple" w-full>Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" p-50 flex-column ai-center>
+        <h2 tmedium tbold tpurple-900 mb-30>What Developers Say</h2>
+        <p tsmall tgray-700 mb-50 w-70p text-center>Join thousands of developers who have transformed their workflow</p>
+        
+        <div responsive re gap-30 w-90p>
+            <div re w-30p p-30 bg-white rounded shadow flex-column ai-center>
+                <div w-60 h-60 circle bg-blue-100 flex-column jc-center ai-center mb-20>
+                    <i class="fas fa-user" tmedium tblue-800></i>
+                </div>
+                <p tsmall tgray-700 mb-20 text-center>"Butterfly CSS has cut my development time in half. The attribute-based approach is revolutionary!"</p>
+                <p tbold tblue-800>Sarah Williams</p>
+                <p tsmall tgray-600>Frontend Developer</p>
+            </div>
+            
+            <div re w-30p p-30 bg-white rounded shadow flex-column ai-center>
+                <div w-60 h-60 circle bg-purple-100 flex-column jc-center ai-center mb-20>
+                    <i class="fas fa-user" tmedium tpurple-800></i>
+                </div>
+                <p tsmall tgray-700 mb-20 text-center>"The responsive attributes are a game-changer. Finally, a framework that understands mobile-first design."</p>
+                <p tbold tpurple-800>Michael Chen</p>
+                <p tsmall tgray-600>UX Designer</p>
+            </div>
+            
+            <div re w-30p p-30 bg-white rounded shadow flex-column ai-center>
+                <div w-60 h-60 circle bg-pink-100 flex-column jc-center ai-center mb-20>
+                    <i class="fas fa-user" tmedium tpink-800></i>
+                </div>
+                <p tsmall tgray-700 mb-20 text-center>"I've tried every CSS framework out there. Butterfly CSS v2 is by far the most intuitive and powerful."</p>
+                <p tbold tpink-800>James Rodriguez</p>
+                <p tsmall tgray-600>Fullstack Developer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section bp p-50 flex-column ai-center>
+        <div w-70p bg-white rounded shadow p-50 flex-column ai-center text-center>
+            <h2 tmedium tbold tpurple-900 mb-20>Ready to Transform Your Workflow?</h2>
+            <p tsmall tgray-700 mb-30 w-80p>Join thousands of developers who have already made the switch to Butterfly CSS v2</p>
+            <button btn="purple" w-200 hover-1>Download Now</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer w-full bg-blue-gray-900 p-50 flex-column ai-center>
+        <div responsive re w-90p jc-space-between>
+            <div flex-column w-30p>
+                <span tbold tlarge twhite mb-20>ButterflyCSS</span>
+                <p tsmall twhite-90>An innovative attribute-based CSS framework for modern web development.</p>
+                <div flex-row gap-20 mt-30>
+                    <div w-40 h-40 circle bg-blue-gray-800 flex-column jc-center ai-center hover-1>
+                        <i class="fab fa-github" tsmall twhite></i>
+                    </div>
+                    <div w-40 h-40 circle bg-blue-gray-800 flex-column jc-center ai-center hover-1>
+                        <i class="fab fa-twitter" tsmall twhite></i>
+                    </div>
+                    <div w-40 h-40 circle bg-blue-gray-800 flex-column jc-center ai-center hover-1>
+                        <i class="fab fa-discord" tsmall twhite></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div flex-column>
+                <span tbold twhite mb-20>Resources</span>
+                <a href="#" tsmall twhite-90 mb-10 hover-1>Documentation</a>
+                <a href="#" tsmall twhite-90 mb-10 hover-1>Tutorials</a>
+                <a href="#" tsmall twhite-90 mb-10 hover-1>Examples</a>
+                <a href="#" tsmall twhite-90 mb-10 hover-1>Blog</a>
+            </div>
+            
+            <div flex-column>
+                <span tbold twhite mb-20>Company</span>
+                <a href="#" tsmall twhite-90 mb-10 hover-1>About Us</a>
+                <a href="#" tsmall twhite-90 mb-10 hover-1>Careers</a>
+                <a href="#" tsmall twhite-90 mb-10 hover-1>Contact</a>
+                <a href="#" tsmall twhite-90 mb-10 hover-1>Press</a>
+            </div>
+        </div>
+        
+        <hr w-90p mt-50 mb-30>
+        <p tsmall twhite-70>© 2023 Butterfly CSS. All rights reserved.</p>
+    </footer>
+</body>
+</html>

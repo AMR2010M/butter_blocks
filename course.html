@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weby Online Academy</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/AMR2010M/butterfly-css@main/float.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  <style>
+    
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden; /* يمنع التمرير الأفقي */
+      font-family: sans-serif;
+    }
+
+ 
+
+   
+
+    .choosevideo {
+      margin: 20px auto;
+    }
+
+   
+   
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+</head>
+<body style="position: relative; min-height: 1000vh;">
+
+  <!-- القائمة العلوية -->
+  <ul bp navbar  twhite  class="dp">
+    <li>Home</li>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JS</li>
+  </ul>
+
+  <!-- قسم الفيديوهات -->
+  <div flex-column>
+    <h1 font-16 center style="font-size: 40px;" center tbp>Weby courses</h1>
+    <div class="choosevideo" w-90p>
+      <!-- تكرار عناصر الكورسات -->
+      <!-- كرر التفاصيل كما تريد -->
+       <video style="display: none;" id="video" w-80p h-500  center mb-50 controls  ></video>
+      <details w-90p bp ol  mb-30  style="border-radius: 8px;" class="faq">
+        <summary twhite style="font-size: 30px; border-radius: 8px;" h-50 w-90p bp  p-10>html Course</summary>
+        <div h-300 class="course html" w-100p p-10 transparent  >
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow class="session" id="s1">Session 1</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 2</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 3</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 4</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 5</div>
+        </div>
+      </details>
+            <details w-90p bp ol  mb-30 style="border-radius: 8px;" class="faq">
+        <summary twhite style="font-size: 30px;"  style="border-radius: 8px;"h-50 w-90p bp rounded p-10>css Course</summary>
+        <div h-300 class="course html" w-100p p-10 transparent>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow class="session">Session 1</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 2</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 3</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 4</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 5</div>
+        </div>
+      </details>
+            <details w-90p bp ol  mb-30  style="border-radius: 8px;" class="faq">
+        <summary twhite style="font-size: 30px;" style="border-radius: 8px;" h-50 w-90p bp rounded p-10>js Course</summary>
+        <div h-300 class="course html" w-100p p-10 transparent>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow class="session">Session 1</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 2</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 3</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 4</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 5</div>
+        </div>
+      </details>
+            <details w-90p bp ol  mb-30 class="faq" >
+        <summary twhite style="font-size: 30px;" h-50 w-90p bp rounded p-10>php Course</summary>
+        <div h-300 class="course html" w-100p p-10 transparent>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow  pointer class="session"> Session 1</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 2</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 3</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 4</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 5</div>
+        </div>
+      </details>
+       <details w-90p bp ol  mb-30 >
+        <summary twhite style="font-size: 30px;" h-50 w-90p bp rounded p-10>tailwind css Course</summary>
+        <div h-300 class="course html" w-100p p-10 transparent>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 1</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 2</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 3</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 4</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer class="session">Session 5</div>
+        </div>
+      </details>
+       <details w-90p bp ol  mb-30 style="border-radius: 8px;" >
+        <summary twhite style="font-size: 30px;" style="border-radius: 8px;" h-50 w-90p bp rounded p-10>butterfly css Course</summary>
+        <div h-300 class="course html" w-100p p-10 transparent>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow  pointer class="session" id="sb">Session 1</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 2</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 3</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 4</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 5</div>
+        </div>
+      </details> <details w-90p bp ol  mb-30 style="border-radius: 8px;" >
+        <summary twhite style="font-size: 30px;" h-50 w-90p bp rounded p-10> application on html,css,js courses(making a full website)</summary>
+        <div h-300 class="course html" w-100p p-10 transparent>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow>Session 1</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 2</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 3</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 4</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 5</div>
+        </div>
+      </details> <details w-90p bp ol  mb-30 style="border-radius: 8px;">
+        <summary twhite style="font-size: 30px;" style="border-radius: 8px;" h-50 w-90p bp rounded p-10>application on php course</summary>
+        <div h-300 class="course html" w-100p p-10 transparent>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow>Session 1</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 2</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 3</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 4</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 5</div>
+        </div>
+      </details> <details w-90p bp ol  mb-30 style="border-radius: 8px;">
+        <summary twhite style="font-size: 30px;"  style="border-radius: 8px;"h-50 w-90p bp rounded p-10> application on js Course</summary>
+        <div h-300 class="course html" w-100p p-10 transparent>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow>Session 1</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 2</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 3</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 4</div>
+          <div h-40 w-90p white mb-10 mt-10 rounded shadow pointer>Session 5</div>
+        </div>
+      </details> 
+      
+      
+      <!-- يمكنك نسخ البلوك أعلاه وتكراره بعدد الدورات اللي عايزها -->
+
+    </div>
+  </div>
+
+  <!-- مسافة فاصلة -->
+  <div h-100p></div>
+  <div space></div>
+
+  <!-- الفوتر -->
+  <footer h-450 w-100p bp twhite p-20 bottom>
+    <h1 font-16 center style="font-size: 40px;">Weby Online Academy</h1>
+    <hr w-90p center />
+    <h1 center font-12 ol>Contacts</h1>
+    <h1 center font-12 ol>Courses</h1>
+    <h1 center font-12 ol>FAQ</h1>
+    <h1 center font-12 ol>Why Us</h1>
+    <hr w-90p center />
+    <h1 font-16 center style="font-size: 20px;" ol>Developed by Amr Kilany, all rights reserved &copy; 2025</h1>
+  </footer>
+
+  <!-- تفعيل AOS -->
+  <script>
+    AOS.init();
+  </script>
+
+
+  <script>
+    document.querySelectorAll('.faq details').forEach((detail) => {
+      detail.addEventListener('toggle', function () {
+        if (detail.open) {
+          document.querySelectorAll('.faq details').forEach((other) => {
+            if (other !== detail) other.open = false;
+          });
+        }
+      });
+    });
+  </script>
+  
+
+ 
+  <script src="video.js"></script>
+</body>
+</html>
